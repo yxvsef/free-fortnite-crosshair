@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "free-fortnite-crosshair"
+version = "0.1.0"
+description = "Free Fortnite crosshair overlay in Python: customizable crosshair overlay for Fortnite players"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["fortnite", "crosshair", "crosshair-overlay", "fps", "gaming", "overlay", "python", "tkinter"]
+dependencies = []
+
+[project.optional-dependencies]
+hotkeys = ["pynput>=1.7"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+free-fortnite-crosshair = "free_fortnite_crosshair.app:main"
+
+[tool.setuptools]
+packages = ["free_fortnite_crosshair"]
