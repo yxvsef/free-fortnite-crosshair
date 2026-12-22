@@ -1,3 +1,3 @@
-"""Free Fortnite Crosshair — free customizable crosshair overlay in Python."""
+"""Free Fortnite Crosshair: pro gallery, designer and overlay."""
 
-__version__ = "0.1.0"
+__version__ = "2.0.0"
