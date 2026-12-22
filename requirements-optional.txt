@@ -1,0 +1,2 @@
+# Optional: global hotkeys (F8/F9 inside the game)
+pynput>=1.7

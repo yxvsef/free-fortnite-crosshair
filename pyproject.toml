@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "free-fortnite-crosshair"
-version = "0.1.0"
-description = "Free Fortnite crosshair overlay in Python: customizable crosshair overlay for Fortnite players"
+version = "2.2.0"
+description = "Free Fortnite crosshair gallery, designer and overlay: 72 pro-inspired crosshairs, favorites, custom designs, FF1 share-code import-export"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-keywords = ["fortnite", "crosshair", "crosshair-overlay", "fps", "gaming", "overlay", "python", "tkinter"]
+keywords = ["fortnite", "crosshair", "fortnite-crosshair", "crosshair-overlay", "pro-crosshair", "gaming", "python", "tkinter", "free-fortnite-crosshair"]
 dependencies = []
 
 [project.optional-dependencies]
